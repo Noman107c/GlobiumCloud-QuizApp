@@ -1,0 +1,116 @@
+/* body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f3f4f6;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.quiz-box {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.question {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.timer {
+  color: rgb(255, 12, 12);
+}
+
+.question-text {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.options button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background: #f9f9f9;
+  transition: 0.2s ease-in-out;
+}
+
+.options button:hover {
+  background: #0054c2ac;
+}
+
+.options button.correct {
+  background: #436c56;
+  border-color: #09e46f;
+}
+
+.options button.wrong {
+  background: #cc6d6d;
+  border-color: #d40808;
+}
+
+.result {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.correct-msg {
+  color: green;
+  font-weight: bold;
+}
+
+.wrong-msg {
+  color: red;
+  font-weight: bold;
+}
+
+.next-btn {
+  margin-top: 10px;
+  background: #3182ce;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.score-bar {
+  position: relative;
+  width: 100%;
+  height: 20px;
+  background-color: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.score-bar > div {
+  position: absolute;
+  top: 0;
+  height: 100%;
+}
+
+.score-red {
+  background-color: #f44336;
+}
+
+.score-yellow {
+  background-color: #ffeb3b;
+}
+
+.score-green {
+  background-color: #4caf50;
+} */
